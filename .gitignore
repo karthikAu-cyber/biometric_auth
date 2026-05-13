@@ -1,0 +1,23 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# User data & temporary files
+data/enrolled_users/*
+!data/enrolled_users/.gitkeep
+data/temp/*
+!data/temp/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Typo folder (if it exists)
+\{config,models,utils,data/

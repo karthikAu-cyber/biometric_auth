@@ -1,0 +1,1 @@
+C:/Users/Karthik/Documents/DESK/biometric_auth/models/pretrained/ecapa_tdnn/custom.py
